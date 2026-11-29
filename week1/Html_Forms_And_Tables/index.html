@@ -37,7 +37,7 @@
             <td>Mild Sweet</td>
         </tr>
     </table>
-
+<br>
     <h3>List of My Favorite Movies</h3>
     <ul type="square">
         <li>
@@ -89,7 +89,7 @@
                 psychology.</p>
         </li>
     </ul>
-
+<br>
     <h3>Documents needed to create a passport in india</h3>
     <ol>
         <li>Proof of Present Address
@@ -134,20 +134,51 @@
         </li>
     </ol>
 
-    <form action="">
-        
+    <br>
+    <h4>User Form</h4>
+    <form action="/">
+        <label for="username">Name: </label>
+        <input type="text" id="username" minlength="3" maxlength="50">
+        <br>
+        <br>
+        <label for="email">Email:</label>
+        <input type="email"  id="email" placeholder="test@test.com" required>
+        <br>
+        <br>
+        <label for="gender">Gender: </label>
+        <br>
+        <br>
+        <label for="male">Male:</label>
+        <input type="radio" id="male" name="gender" required>
+        <br>
+        <label for="female">Female:</label>
+        <input type="radio" id="female" name="gender" required>
+        <br>
+        <label for="other">Other:</label>
+        <input type="radio" id="other" name="gender" required>
+        <br>
+        <br>
 
+        <label for="age">Age:</label>
+        <select name="age" id="age">
+            <option value="1">18-24</option>
+            <option value="2">25-34</option>
+            <option value="3">35-44</option>
+            <option value="4">45-54</option>
+            <option value="5">55-63</option>
+            <option value="6">64-72</option>
+            <option value="7">73-81</option>
+            <option value="8">82-91</option>
+            <option value="9">92-101</option>
+        </select>
+            <br>
+            <br>
+        <label for="newsletter">Check for free weekly news letter</label>    
+        <input type="checkbox" name="newsletter" id="newsletter">
+        <br>
+        <br>
+        <button type="submit">Submit</button>
     </form>
-
-
-
-
-
-
-
-    <footer>
-
-    </footer>
 
 </body>
 
