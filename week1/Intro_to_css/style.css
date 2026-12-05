@@ -1,0 +1,270 @@
+
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+
+body{
+    /* height: 100vh; */
+    background-color: #EEEDF0;
+}
+
+.parent {
+  display: flex;
+  justify-content: center;  
+  align-items: center;      
+  height: 100vh;           
+}
+
+
+.card{
+    /* border: 1px solid black; */
+
+    border-radius: 20px;
+    padding: 20px;
+    width: 350px;
+    background-color: white;
+}
+
+.index-card-height{
+    height: 590px; 
+}
+
+.inner-card{
+    margin: 30px;
+}
+
+.border-radius-10px{
+    border-radius: 10px;
+}
+
+.border-radius-5px{
+    border-radius: 5px;
+}
+
+.border{
+    border: 1px solid #3BB489;
+}
+
+.primary-button{
+    background-color: #3BB489;
+    color: white;
+}
+
+
+select {
+    appearance: none;
+    background-image: url("./images/down-arrow.svg");
+    background-repeat: no-repeat;
+    background-position: right 15px center;
+    background-size: 12px;
+}
+
+select option {
+    background-color: white;
+    color: black;
+    font-size: 14px;
+    padding: 10px;
+}
+
+select option:checked {
+    background-color: #ede9fe;
+    color: #3BB489;
+}
+
+.padding-5px{
+    padding: 5px;
+}
+
+.padding-10px{
+    padding: 10px;
+}
+
+.padding-x-10px{
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.input-box-10px{
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.padding-x-20px{
+    padding-left: 10px;
+    padding-right: 10px;
+}
+
+.select-style{
+    outline: 0;
+}
+
+
+.text-center{
+    text-align: center;
+}
+
+.text-left{
+    text-align: left;
+}
+
+.input-style{
+    padding: 10px;
+    width: 100%;
+}
+
+/* .icon{
+    padding: 5px;
+} */
+
+.padding{
+    padding: 5px;
+}
+
+.end-icon{
+    margin-left: auto;
+    opacity: 0.5;
+}
+
+.opacity-04{
+    opacity: 0.4;
+}
+
+.opacity-05{
+    opacity: 0.5;
+}
+
+.opacity-07{
+    opacity: 0.7;
+}
+
+.opacity-09{
+    
+    opacity: 1;
+}
+/* 
+.input-style:focus{
+    border: 1px solid #3edea6;
+    box-shadow: 0 0 0 7 px rgba(59, 130, 246, 0.2);
+} */
+
+.form-group{
+    outline: none;
+    box-shadow: none;
+}
+
+.form-group-col{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.form-group-col input:focus {
+    border: 2px solid #85e8d9;
+    outline: none;
+    box-shadow: 0 0 10px rgba(133, 232, 217, 0.5);
+}
+
+.form-group-col:focus-within label {
+    color: #3BB489;
+}
+
+.remove-outline{
+  border: none;
+  outline: none;
+}
+
+.flex-1{
+    flex: 1;
+}
+
+.form-group input:focus{
+    border: 2px solid #85e8d9;
+    outline: none;
+    box-shadow: 0 0 10px rgba(133, 232, 217, 0.5);
+    /* box-shadow: none; */
+}
+
+label{
+    font-size: x-small;
+}
+
+
+.card-number{
+    flex: 1;
+    min-width: 0;
+}
+.expirey{
+    width: 55px;
+}
+.cvc{
+    width: 35px;
+}
+
+.option:focus-within {
+    border: 2px solid #85e8d9;
+    box-shadow: 0 0 10px rgba(133, 232, 217, 0.5);
+}
+
+.top-margin-10px{
+    margin-top: 10px;
+}
+
+.top-margin-25px{
+    margin-top: 25px;
+}
+
+.margin-x-10px{
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+
+.font-size-small{
+    font-size: small;
+}
+
+.firstCardImg{
+    width: 100%;
+}
+
+
+.option{
+    display: flex;
+}
+
+.unlink{
+    text-decoration: none;
+    color: black;
+    justify-content: left;
+
+}
+
+.justify-center{
+    justify-content: center;
+}
+
+.hide-n-show{
+    visibility: hidden;
+}
+
+
+.option:hover .hide-n-show{
+    visibility: visible;
+}
+
+.option:hover{
+    background-color: #F3F3F5;
+    border-radius: 10px;
+}
+
+
+.grey-background{
+    background-color: rgb(245, 244, 244);
+}
