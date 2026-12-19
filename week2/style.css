@@ -150,6 +150,10 @@ a:hover{
     margin-top: 10px;
 }
 
+.margin-t-30px{
+    margin-top: 30px;
+}
+
 .margin-t-5px{
     margin-top: 5px;
 }
@@ -165,6 +169,10 @@ a:hover{
 
 .gap-5{
     gap: 5px;
+}
+
+.gap-8{
+    gap: 8px;
 }
 
 .gap-16{
@@ -183,6 +191,10 @@ a:hover{
     flex-wrap: wrap;
 }
 
+.flex-1{
+    flex: 1;
+}
+
 .relative{
     position: relative;
     
@@ -199,6 +211,99 @@ a:hover{
 }
 
 .border-2px-50{
-    border: 2px solid rgb(12,16,20,1);
+    border: 2px solid rgb(35, 46, 57);
     border-radius: 50%;
+}
+
+
+
+.border-2px-15{
+    border: 2px solid rgb(37, 49, 61);
+    border-radius: 15px;
+}
+
+.bg-button{
+    background-color: rgb(39, 49, 59);
+    color: white;
+    border: none;
+}  
+
+.reel-size{
+    /* border: 2px solid rgb(149, 159, 170);; */
+    width: 250px;
+    height: 400px;
+    background-color: aqua;
+
+}
+
+.color-1 {
+    background-color: crimson;
+}
+
+.color-2 {
+    background-color: royalblue;
+}
+
+.color-3 {
+    background-color: forestgreen;
+}
+
+.color-4 {
+    background-color: gold;
+}
+
+.color-5 {
+    background-color: darkorange;
+}
+
+.color-6 {
+    background-color: aqua;
+}
+
+.color-7 {
+    background-color: mediumorchid;
+}
+
+.color-8 {
+    background-color: teal;
+}
+
+.color-9 {
+    background-color: coral;
+}
+
+.color-10 {
+    background-color: indigo;
+}
+
+.color-11 {
+    background-color: limegreen;
+}
+
+.color-12 {
+    background-color: hotpink;
+}
+
+.color-13 {
+    background-color: sienna;
+}
+
+.color-14 {
+    background-color: slategray;
+}
+
+.color-15 {
+    background-color: khaki;
+}
+
+.color-16 {
+    background-color: navy;
+}
+
+.color-17 {
+    background-color: olive;
+}
+
+.color-18 {
+    background-color: maroon;
 }
